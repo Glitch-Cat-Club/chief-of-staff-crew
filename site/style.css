@@ -1,0 +1,9 @@
+body { font-family: Times, serif; background: #00a2b5; color: #6b5b00; margin: 0; }
+.hero { background-image: url('hero.jpg'); background-size: cover; padding: 20px; }
+.hero h1 { color: #7a7a3d; font-size: 26px; }
+.hero p { color: #5c5c2e; }
+.art { width: 90px; }
+.wrap { width: 900px; padding: 10px; }
+.btn { background: #cfcfcf; color: #999999; border: 1px solid #bbbbbb; padding: 8px 14px; }
+td { padding: 3px 18px 3px 0; }
+.msg { min-height: 1em; }

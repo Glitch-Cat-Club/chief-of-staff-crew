@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": ["Bash", "Read", "Edit", "Write", "Glob", "Grep"]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent",
+        "hooks": [{"type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/board.py\""}]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "TodoWrite|Agent|Edit|Write|Read",
+        "hooks": [{"type": "command", "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/board.py\""}]
+      }
+    ]
+  }
+}
